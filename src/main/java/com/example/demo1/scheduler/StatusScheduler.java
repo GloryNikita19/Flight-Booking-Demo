@@ -44,6 +44,7 @@ public class StatusScheduler {
             ticket.setBookingStatus(BookingStatus.CONFIRMED);
             ticketRepo.save(ticket);
         });
+
         if(!pendingTickets.isEmpty()){
             System.out.println("Processed " + pendingTickets.size() + " tickets");
         }
